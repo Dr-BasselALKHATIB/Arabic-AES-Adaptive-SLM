@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "models": {
+    "Qwen": [
+      "Qwen/Qwen3-4B",
+      "1cfa9a7208912126459214e8b04321603b3df60c"
+    ],
+    "ASL": [
+      "saai-sa/ASL-4B-v1",
+      "79e330632b368ad3d4b919085ab1d6ffaf6d8397"
+    ]
+  },
+  "prompt_hash": "2d293f72987bf9197cfcabbcf4a7d5a012c8f202ffe2ff452740f4279de83d1b",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "sklearn": "1.6.1",
+  "split_counts": {
+    "Train": 807,
+    "Validation": 279,
+    "Test": 270,
+    "Sensitivity": 24
+  },
+  "test_paired_n": 270,
+  "bootstrap": 10000,
+  "prior_exploratory_overlap_not_excluded": true,
+  "runtime_is_offline_estimate": true
+}

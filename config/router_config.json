@@ -1,0 +1,33 @@
+{
+  "features": {
+    "ScoreOnly": [
+      "Qwen_Score"
+    ],
+    "RubricOnly": [
+      "Zero_Rubric_Ratio",
+      "Full_Rubric_Ratio",
+      "Partial_Rubric_Ratio",
+      "Rubric_Score_Std",
+      "Min_Rubric_Score",
+      "Max_Rubric_Score",
+      "Arithmetic_Error"
+    ],
+    "Full": [
+      "Qwen_Score",
+      "Zero_Rubric_Ratio",
+      "Full_Rubric_Ratio",
+      "Partial_Rubric_Ratio",
+      "Rubric_Score_Std",
+      "Min_Rubric_Score",
+      "Max_Rubric_Score",
+      "Arithmetic_Error"
+    ]
+  },
+  "thresholds": {
+    "Efficiency": 0.05,
+    "Balanced": 0.02,
+    "Accuracy": 0.0
+  },
+  "alpha": 1,
+  "primary": "Efficiency"
+}

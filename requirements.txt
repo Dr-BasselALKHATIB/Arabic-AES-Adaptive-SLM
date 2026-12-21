@@ -1,0 +1,16 @@
+# Run the main notebook in a CUDA-enabled Google Colab runtime.
+# Recorded experiment: PyTorch 2.14.1+cu130, Tesla T4 (see config/run_manifest.json).
+# Use a CUDA-compatible PyTorch installation for your hardware; do not install the CPU wheel for inference.
+transformers==5.24.1
+accelerate==1.16.0
+bitsandbytes==0.51.0
+scikit-learn==1.6.1
+huggingface_hub>=0.34,<2
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+joblib
+tqdm
+ipython
