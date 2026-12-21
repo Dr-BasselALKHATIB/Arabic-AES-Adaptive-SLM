@@ -1,0 +1,24 @@
+flowchart TD
+  subgraph Training
+    A[Training responses] --> B[Qwen3-4B]
+    A --> C[ASL-4B]
+    B --> D[Extract rubric features]
+    B --> E[Calculate benefit]
+    C --> E
+    H[Human reference scores] --> E
+    D --> F[Train Ridge regression]
+    E --> F
+  end
+  subgraph Inference
+    G[New response and rubric] --> Q[Qwen3-4B]
+    Q --> R[Extract rubric features]
+    R --> S[Frozen benefit predictor]
+    S --> T{Predicted benefit exceeds threshold?}
+    T -->|No| U[Retain primary grade]
+    T -->|Yes| V[Activate ASL-4B]
+    Q --> W[Average both grades]
+    V --> W
+    U --> Z[Final grade]
+    W --> Z
+  end
+  F -.-> S

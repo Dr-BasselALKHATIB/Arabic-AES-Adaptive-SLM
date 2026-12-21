@@ -1,0 +1,7 @@
+﻿Question_ID,Sensitivity,Test,Train,Validation
+Q1,0,56,174,49
+Q2,0,61,161,57
+Q3,2,54,157,66
+Q4,8,33,107,33
+Q5,11,32,100,38
+Q6,3,34,108,36
