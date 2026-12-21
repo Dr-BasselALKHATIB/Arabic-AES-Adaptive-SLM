@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Sensitive information
+.env
+.env.*
+secrets/
+credentials.json
+
+# Local datasets and raw predictions
+data/
+Dataset/
+raw_data/
+checkpoints/
+*checkpoint.csv
+*predictions.csv
+split_manifest.csv
+
+# Model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Temporary files
+*.log
+*.tmp
+*.zip
+
+# Operating system
+.DS_Store
+Thumbs.db
